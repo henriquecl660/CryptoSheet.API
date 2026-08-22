@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CryptoSheet.API/CryptoSheet.API.csproj" />
+    <Project Path="src/CryptoSheet.Application/CryptoSheet.Application.csproj" />
+    <Project Path="src/CryptoSheet.Communication/CryptoSheet.Communication.csproj" />
+    <Project Path="src/CryptoSheet.Domain/CryptoSheet.Domain.csproj" />
+    <Project Path="src/CryptoSheet.Exceptions/CryptoSheet.Exceptions.csproj" />
+    <Project Path="src/CryptoSheet.Infrastructure/CryptoSheet.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
