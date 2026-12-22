@@ -17,7 +17,8 @@
 # Visão Geral
 
 - A arquitetura dessa api é dividida em projetos de aplicação, comunicação, domínio e exceções.
-- Essa api possui projetos para testes unitários e testes de integração.
+- Essa api possui projetos para testes unitários e testes de integração automatizados.
+  - Os testes de integração criam um novo banco com docker usando Testcontainers (https://testcontainers.com/) 
 
 # CryptoSheet API V 1.0
 
